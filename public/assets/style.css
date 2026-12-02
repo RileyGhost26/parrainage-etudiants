@@ -1,0 +1,20 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #f3f5f7; color: #243044; }
+header { background: #173b63; color: white; text-align: center; padding: 35px 15px; }
+main { max-width: 850px; margin: 30px auto; padding: 25px; background: white; border-radius: 8px; }
+h1 { color: #173b63; }
+header h1 { color: white; }
+.stats { display: flex; gap: 15px; justify-content: center; flex-wrap: wrap; }
+.carte { background: #eaf1f8; padding: 20px; min-width: 130px; text-align: center; border-radius: 6px; }
+.carte strong, .carte span { display: block; }
+.carte strong { font-size: 28px; color: #173b63; }
+nav { display: flex; justify-content: center; gap: 15px; margin-top: 25px; }
+a { color: #1763a6; }
+nav a, button { background: #1763a6; color: white; padding: 11px 16px; border: 0; border-radius: 5px; text-decoration: none; cursor: pointer; }
+form { display: grid; gap: 10px; max-width: 500px; }
+input, select { padding: 10px; border: 1px solid #bbb; border-radius: 4px; width: 100%; }
+.message { background: #e6f5e9; padding: 12px; border-radius: 5px; }
+table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+th, td { border: 1px solid #ddd; padding: 10px; text-align: left; }
+th { background: #eaf1f8; }
+@media (max-width: 600px) { main { margin: 12px; padding: 16px; } nav { flex-direction: column; } }
