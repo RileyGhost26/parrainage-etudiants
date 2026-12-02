@@ -1,1 +1,9 @@
-[]
+[
+    {
+        "id": "6b10a33088444",
+        "nom": "Sassou",
+        "email": "emmanuelthoby06@gmail.com",
+        "filiere": "IGL",
+        "disponibilite": "oui"
+    }
+]

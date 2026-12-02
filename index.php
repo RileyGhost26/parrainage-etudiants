@@ -1,5 +1,5 @@
 <?php
-require_once __DIR__ . '/../src/Storage.php';
+require_once __DIR__ . '/src/storage.php';
 $parrains = Storage::lire('parrains');
 $filleuls = Storage::lire('filleuls');
 $binomes = Storage::lire('binomes');
@@ -10,7 +10,7 @@ $binomes = Storage::lire('binomes');
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Parrainage étudiant</title>
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="/public/assets/style.css">
 </head>
 <body>
 <header><h1>Parrainage étudiant</h1><p>Ensemble, facilitons l'intégration des nouveaux étudiants.</p></header>

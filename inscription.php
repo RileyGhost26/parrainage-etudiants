@@ -1,5 +1,5 @@
 <?php
-require_once __DIR__ . '/../src/Storage.php';
+require_once __DIR__ . '/src/storage.php';
 $message = '';
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $role = $_POST['role'] ?? '';
@@ -20,7 +20,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 ?>
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Inscription</title><link rel="stylesheet" href="assets/style.css"></head>
+<title>Inscription</title><link rel="stylesheet" href="/public/assets/style.css">
 <body><main><h1>Inscription</h1>
 <?php if ($message): ?><p class="message"><?= htmlspecialchars($message) ?></p><?php endif; ?>
 <form method="post">

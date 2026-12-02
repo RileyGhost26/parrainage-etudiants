@@ -1,5 +1,5 @@
 <?php
-require_once __DIR__ . '/../src/Storage.php';
+require_once __DIR__ . '/src/storage.php';
 $message = '';
 $parrains = Storage::lire('parrains');
 $filleuls = Storage::lire('filleuls');
@@ -32,7 +32,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 ?>
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Binômes</title><link rel="stylesheet" href="assets/style.css"></head>
+<title>Binômes</title><link rel="stylesheet" href="/public/assets/style.css"></head>
 <body><main><h1>Binômes de parrainage</h1>
 <?php if ($message): ?><p class="message"><?= htmlspecialchars($message) ?></p><?php endif; ?>
 <form method="post"><button type="submit">Générer les binômes</button></form>
