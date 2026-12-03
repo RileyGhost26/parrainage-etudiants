@@ -31,13 +31,42 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 }
 ?>
 <!DOCTYPE html>
-<html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Binômes</title><link rel="stylesheet" href="/public/assets/style.css"></head>
-<body><main><h1>Binômes de parrainage</h1>
-<?php if ($message): ?><p class="message"><?= htmlspecialchars($message) ?></p><?php endif; ?>
-<form method="post"><button type="submit">Générer les binômes</button></form>
-<?php if (!$binomes): ?><p>Aucun binôme pour le moment.</p><?php else: ?>
-<table><tr><th>Parrain</th><th>Filleul</th><th>Filière</th></tr>
-<?php foreach ($binomes as $b): ?><tr><td><?= htmlspecialchars($b['parrain']) ?></td><td><?= htmlspecialchars($b['filleul']) ?></td><td><?= htmlspecialchars($b['filiere']) ?></td></tr><?php endforeach; ?>
-</table><?php endif; ?>
-<p><a href="index.php">Retour à l'accueil</a></p></main></body></html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Binômes</title>
+        <link rel="stylesheet" href="/public/assets/style.css">
+    </head>
+    <body>
+        <main>
+            <h1>Binômes de parrainage</h1>
+        <?php if ($message): ?>
+           <p class="message"><?= htmlspecialchars($message) ?></p>
+        <?php endif; ?>
+        <form method="post">
+            <button type="submit">Générer les binômes</button>
+        </form>
+        <?php if (!$binomes): ?>
+            <p>Aucun binôme pour le moment.</p>
+        <?php else: ?>
+        <table>
+            <tr>
+                <th>Parrain</th>
+                <th>Filleul</th>
+                <th>Filière</th>
+            </tr>
+        <?php foreach ($binomes as $b): ?>
+            <tr>
+                <td><?= htmlspecialchars($b['parrain']) ?></td>
+                <td><?= htmlspecialchars($b['filleul']) ?></td>
+                <td><?= htmlspecialchars($b['filiere']) ?></td>
+            </tr>
+        <?php endforeach; ?>
+       </table><?php endif; ?>
+            <p>
+                <a href="index.php">Retour à l'accueil</a>
+            </p>
+        </main>
+    </body>
+    </html>
